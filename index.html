@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premium CSS Hover Magic Button</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <p class="eyebrow">PREMIUM CSS BUTTON</p>
+    <h1>Hover = Magic</h1>
+  </header>
+
+  <section class="demo">
+    <h2>BASIC BUTTON</h2>
+    <div class="button-stage basic-stage">
+      <button class="offer-btn basic-btn" type="button">Get Offer</button>
+    </div>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM CSS BUTTON</h2>
+    <div class="button-stage premium-stage">
+      <div class="offer-wrap">
+        <div class="info-card top-card">
+          <span class="info-label">expires in...</span>
+          <strong>24 HOURS</strong>
+        </div>
+        <button class="offer-btn premium-btn" type="button">
+          <span>Get Offer</span>
+        </button>
+        <div class="info-card bottom-card">
+          <span class="tiny-spark">✦</span>
+          <strong>... 8 hours</strong>
+        </div>
+        <div class="particles" aria-hidden="true">
+          <span>✦</span><span>•</span><span>✧</span><span>◆</span>
+          <span>•</span><span>✦</span><span>✧</span><span>•</span>
+        </div>
+      </div>
+      <p class="hint">Hover over the button to see the magic</p>
+    </div>
+  </section>
+
+  <section class="code-grid" aria-label="Readable code snippets from the video">
+    <div class="code-window">
+      <div class="window-head"><i></i><i></i><i></i><b>HTML</b></div>
+      <pre><code>&lt;div class="offer-wrap"&gt;
+  &lt;div class="info-card top-card"&gt;
+    &lt;span&gt;expires in...&lt;/span&gt;
+    &lt;strong&gt;24 HOURS&lt;/strong&gt;
+  &lt;/div&gt;
+
+  &lt;button class="offer-btn"&gt;
+    &lt;span&gt;Get Offer&lt;/span&gt;
+  &lt;/button&gt;
+
+  &lt;div class="particles"&gt;
+    &lt;!-- decorative particles --&gt;
+  &lt;/div&gt;
+
+  &lt;div class="info-card bottom-card"&gt;
+    ...
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-head"><i></i><i></i><i></i><b>CSS</b></div>
+      <pre><code><em>.offer-btn</em> {
+  width: 330px;
+  height: 112px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg,
+    #4b35ff, #6489ff, #47dcff, #ff61d2);
+}
+
+<em>.offer-btn:hover</em> {
+  transform: translateY(-10px) scale(1.04);
+  animation: gradientMove 4s linear infinite;
+  box-shadow: 0 30px 65px rgba(84,95,255,.34);
+}
+
+<em>.particles span</em> { opacity: 1; }
+
+<em>.offer-wrap:has(.offer-btn:hover)
+.particles span:nth-child(1)</em> {
+  animation: blast1 1.8s infinite;
+}</code></pre>
+    </div>
+  </section>
+  <footer>
+    <strong>FOLLOW FOR MORE CSS MAGIC</strong>
+    <span class="subscribe">▶ &nbsp; SUBSCRIBE</span>
+  </footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
